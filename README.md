@@ -21,7 +21,8 @@ be combined to support data-driven healthcare analysis.
 🖼️ Dashboard Preview
 
 Add your dashboard screenshot to the repository and name it
-"C:\Users\harde\OneDrive\Pictures\Screenshots\Screenshot 2026-08-19 173029.png"
+<img width="671" height="375" alt="Screenshot 2026-08-19 173029" src="https://github.com/user-attachments/assets/e3f90a50-e8e3-4f81-9bbd-c785839004dc" />
+
 
 
 
